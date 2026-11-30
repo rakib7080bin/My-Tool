@@ -25,7 +25,7 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote, unquote
 import hashlib as _hl
 
-LICENSE_URL = "https://raw.githubusercontent.com/rakib7080bin/My-Tool-Licenses/Master/keys.txt"
+LICENSE_URL = "https://raw.githubusercontent.com/rakib7080bin/My-Tool-Licenses/main/keys.txt"
 LIC_GRACE = 6 * 3600
 
 def _lic_cache():
